@@ -1,8 +1,11 @@
 # Responsi Senior Project - Studi Kasus 1
 
 Nama : Aqidatul Izzah 
+
 NIU : 533730 
+
 Sesi : Responsi 2 
+
 Secret String : 062645e40b624e50484a249beecc1708d32d8f961e5c812a673a1a3d15b2609320261211030840 
 
 ## Checklist Responsi
